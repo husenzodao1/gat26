@@ -1,5 +1,5 @@
-const V='gat-b6632df7';
-const PRE=['./','b/0.bin?v=b6632df7','b/1.bin?v=b6632df7','b/2.bin?v=b6632df7','b/3.bin?v=b6632df7','b/4.bin?v=b6632df7','b/5.bin?v=b6632df7','img/ru11-poet.webp','img/ru12-writer.webp','img/ru13-plant.webp','img/ru14-picture.webp','icon.svg','manifest.webmanifest'];
+const V='gat-dd3a2484';
+const PRE=['./','b/0.bin?v=dd3a2484','b/1.bin?v=dd3a2484','b/2.bin?v=dd3a2484','b/3.bin?v=dd3a2484','b/4.bin?v=dd3a2484','b/5.bin?v=dd3a2484','img/ru11-poet.webp','img/ru12-writer.webp','img/ru13-plant.webp','img/ru14-picture.webp','icon.svg','manifest.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(PRE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);

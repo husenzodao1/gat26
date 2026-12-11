@@ -21,7 +21,7 @@
 <div id="app"><div id="ld"><div>Загрузка<i></i></div></div></div>
 <noscript>Для работы сайта нужен JavaScript.</noscript>
 <script>
-(function(){var V='b6632df7',N=6,app=document.getElementById('app');
+(function(){var V='dd3a2484',N=6,app=document.getElementById('app');
 function fail(t){app.innerHTML='<div style="max-width:420px;margin:30vh auto;padding:0 24px;text-align:center;color:#8b8b92;font:15px/1.5 system-ui,sans-serif">'+t+'</div>'}
 if(!('DecompressionStream' in window)){fail('Этот браузер устарел. Открой сайт в свежем Chrome или Safari.');return}
 var parts=[];for(var i=0;i<N;i++)parts.push(fetch('b/'+i+'.bin?v='+V).then(function(r){if(!r.ok)throw new Error(r.status);return r.arrayBuffer()}));
