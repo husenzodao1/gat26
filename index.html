@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GAT 2026 · подготовка</title>
+<meta name="description" content="Подготовка к GAT: физика, русский язык, алгебра, ICT, таджикский. Учёба с объяснениями и тесты с оценкой из 10.">
+<meta name="theme-color" content="#f7f7f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GAT 2026">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=Monsieur+La+Doulaise&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css" crossorigin="anonymous">
+<style>body{margin:0;background:#f7f7f5;font-family:Onest,system-ui,sans-serif}@media (prefers-color-scheme:dark){body{background:#0e0e10}}#ld{position:fixed;inset:0;display:grid;place-items:center;color:#8b8b92;font-size:15px}#ld i{display:block;width:120px;height:2px;background:#e6e6e2;margin:14px auto 0;overflow:hidden;border-radius:2px}#ld i:after{content:"";display:block;width:40%;height:100%;background:#8b8b92;animation:l 1s ease-in-out infinite}@keyframes l{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}</style>
+</head>
+<body>
+<div id="app"><div id="ld"><div>Загрузка<i></i></div></div></div>
+<noscript>Для работы сайта нужен JavaScript.</noscript>
+<script>
+(function(){var V='b6632df7',N=6,app=document.getElementById('app');
+function fail(t){app.innerHTML='<div style="max-width:420px;margin:30vh auto;padding:0 24px;text-align:center;color:#8b8b92;font:15px/1.5 system-ui,sans-serif">'+t+'</div>'}
+if(!('DecompressionStream' in window)){fail('Этот браузер устарел. Открой сайт в свежем Chrome или Safari.');return}
+var parts=[];for(var i=0;i<N;i++)parts.push(fetch('b/'+i+'.bin?v='+V).then(function(r){if(!r.ok)throw new Error(r.status);return r.arrayBuffer()}));
+Promise.all(parts).then(function(b){return new Response(new Blob(b).stream().pipeThrough(new DecompressionStream('gzip'))).text()}).then(function(t){
+var k=t.indexOf('\n/*@@SPLIT@@*/\n'),st=document.createElement('style');st.textContent=t.slice(0,k);document.head.appendChild(st);
+var s=document.createElement('script');s.textContent=t.slice(k+15);document.body.appendChild(s)}).catch(function(){fail('Не получилось загрузить. Проверь интернет и обнови страницу.')})})();
+</script>
+</body>
+</html>
