@@ -5,11 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>GAT 2026 · подготовка</title>
 <meta name="description" content="Подготовка к GAT: физика, русский язык, алгебра, ICT, таджикский. Учёба с объяснениями и тесты с оценкой из 10.">
-<meta name="theme-color" content="#f7f7f5">
+<meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e10" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="GAT 2026">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +25,8 @@
 <div id="app"><div id="ld"><div>Загрузка<i></i></div></div></div>
 <noscript>Для работы сайта нужен JavaScript.</noscript>
 <script>
-(function(){var V='dd3a2484',N=6,app=document.getElementById('app');
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__bip=e});
+(function(){var V='aa7dafdb',N=6,app=document.getElementById('app');
 function fail(t){app.innerHTML='<div style="max-width:420px;margin:30vh auto;padding:0 24px;text-align:center;color:#8b8b92;font:15px/1.5 system-ui,sans-serif">'+t+'</div>'}
 if(!('DecompressionStream' in window)){fail('Этот браузер устарел. Открой сайт в свежем Chrome или Safari.');return}
 var parts=[];for(var i=0;i<N;i++)parts.push(fetch('b/'+i+'.bin?v='+V).then(function(r){if(!r.ok)throw new Error(r.status);return r.arrayBuffer()}));
